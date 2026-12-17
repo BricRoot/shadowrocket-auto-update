@@ -3,5 +3,11 @@
 # DOMAIN-SUFFIX,google.com,PROXY
 # DOMAIN-SUFFIX,youtube.com,PROXY
 # DOMAIN-SUFFIX,bilibili.com,DIRECT
+IP-CIDR,192.168.2.0/24,🇨🇳局域网直连,no-resolve
+DOMAIN-SUFFIX,chenlove.com,DIRECT
+DOMAIN-SUFFIX,chenjihan.com,DIRECT
+RULE-SET,https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf,REJECT
+RULE-SET,https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/shadowrocket/apns.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/nodeseek.list,日本
 RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/meta.list,日本
+RULE-SET,https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/refs/heads/main/HK_Banks_Direct.list,DIRECT
