@@ -1,0 +1,5 @@
+# 每行填写一条 Shadowrocket Rule
+# 示例：
+# DOMAIN-SUFFIX,google.com,PROXY
+# DOMAIN-SUFFIX,youtube.com,PROXY
+# DOMAIN-SUFFIX,bilibili.com,DIRECT

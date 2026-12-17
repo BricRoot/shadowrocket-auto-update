@@ -1,0 +1,5 @@
+# 每行填写一个 Shadowrocket Proxy Group
+# 请确保策略组引用的节点/策略组名称存在于 lazy.conf
+# 示例：
+# 日本负载均衡 = load-balance, 日本节点, 新加坡节点, url=http://www.gstatic.com/generate_204, interval=300
+# 新加坡负载均衡 = load-balance, 新加坡节点, 日本节点, url=http://www.gstatic.com/generate_204, interval=300
