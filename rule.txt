@@ -3,3 +3,5 @@
 # DOMAIN-SUFFIX,google.com,PROXY
 # DOMAIN-SUFFIX,youtube.com,PROXY
 # DOMAIN-SUFFIX,bilibili.com,DIRECT
+RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/nodeseek.list,日本
+RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/meta.list,日本
