@@ -10,4 +10,4 @@ RULE-SET,https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_on
 RULE-SET,https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/shadowrocket/apns.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/nodeseek.list,日本
 RULE-SET,https://raw.githubusercontent.com/ddranic/ios-proxy-rules/main/geosite/shadowrocket/meta.list,日本
-RULE-SET,https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/refs/heads/main/HK_Banks_Direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/main/HK_Banks_Direct.list,DIRECT
